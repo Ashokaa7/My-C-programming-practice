@@ -1,3 +1,4 @@
+//Changing variable value of by 20 using pointers
 #include<stdio.h>
 void inc_age(float *x);
 int main()
