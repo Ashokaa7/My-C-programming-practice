@@ -1,3 +1,4 @@
+//program to check input is alpha numeric or not
 #include <stdio.h>
 int my_isalnum(int ch)
 {
