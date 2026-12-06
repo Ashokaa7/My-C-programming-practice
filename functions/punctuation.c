@@ -1,3 +1,4 @@
+//Program to check input is Puntuations or not
 #include <stdio.h>
 
 //int my_isalnum(int);
