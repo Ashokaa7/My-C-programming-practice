@@ -1,3 +1,4 @@
+//Program to check input is hexa decimal or not
 #include <stdio.h>
 
 int my_isxdigit(int ch)
