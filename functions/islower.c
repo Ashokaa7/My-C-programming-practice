@@ -1,4 +1,4 @@
-//date: 01/12/2026
+//program to check input is lower case or not
 
 #include <stdio.h>
 
@@ -10,16 +10,12 @@ int my_islower(int ch)
     }
     return 0;
 }
-
-
 int main()
 {
     char ch;
     int ret;
-    
     printf("Enter the character:");
     scanf("%c", &ch);
-    
     ret = my_islower(ch);
     if(ret)
     {
