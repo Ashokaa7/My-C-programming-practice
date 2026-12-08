@@ -1,4 +1,4 @@
-//two pointers
+//two pointers example
 #include<stdio.h>
 void reverse(int *start,int *end);
 int main()
