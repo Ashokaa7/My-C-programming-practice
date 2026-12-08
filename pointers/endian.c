@@ -1,3 +1,4 @@
+//Endianess of system
 #include<stdio.h>
 int main()
 {
