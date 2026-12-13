@@ -1,3 +1,4 @@
+//program to write every char of string in new line
 #include<stdio.h>
 int main()
 {
