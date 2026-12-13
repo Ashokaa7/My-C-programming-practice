@@ -19,5 +19,6 @@ int main()
             continue;
         }
     }
+    
     printf("Your input have %d Upper case letter & %d lower case letter.\n",upper,lower);
 }
